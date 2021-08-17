@@ -1,8 +1,7 @@
-# Batagelj
-
-## Cobiss
-
+# Cobiss
+ 
 https://home.izum.si/COBISS/bib/Home_SI_en.html
+
 https://bib.cobiss.net/biblioweb/search/si/eng/conor?itemid=&mstid=&query=egon+zakraj%C5%A1ek
 
 00225	Vidav, Ivan
@@ -49,7 +48,7 @@ https://bib.cobiss.net/biblioweb/search/si/eng/conor?itemid=&mstid=&query=egon+z
 
 04881	Lesjak, Janez, 1942-
 
-Železnikar, Anton P. [00152]
+00152   Železnikar, Anton P. 
 
 01359	Zupan, Jure, 1943-
 
