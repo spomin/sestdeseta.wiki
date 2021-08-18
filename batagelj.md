@@ -6,7 +6,19 @@ O začetkih računalništva pri nas in vlogi matematikov pri tem sem zbral nekaj
 
 * Vegove tablice
 * Križaničeva knjiga Elektronski računalniki
-* Več knjig v zbirki Sigma, ki prinašajo temeljne vsebine za računalniško matematiko
+* Več knjig v zbirki Sigma, ki prinašajo temeljne vsebine za računalniško matematiko:
+Alojzij Vadnal: Elementarni uvod v verjetnostni račun (1959),
+Niko Prijatelj: Uvod v matematično logiko (1960),
+Ivan Vidav: Algebra (1961),
+France Križanič: Vektorji, matrike, tenzorji (1962),
+Zvonimir Bohte: Numerično reševanje enačb (1964),
+France Križanič: Elektronski aritmetični računalniki (1960),
+Niko Prijatelj: Matematične strukture I (1964),
+Rajko Jamnik: Elementi teorije informacije (1964),
+Ivan Vidav: Števila in matematične teorije (1965),
+Rajko Jamnik: Teorija iger (1966),
+Jože Grasselli: Osnove teorije števil (1966),
+Niko Prijatelj: Matematične strukture II (1967).
 * ZUSE
 * Več člankov v Obzorniku z računalniškimi vsebinami ([COBISS](cobiss))
 * Računalniški predmeti na matematiki
