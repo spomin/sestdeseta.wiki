@@ -2,7 +2,7 @@
 
 Sam sem prišel v stik z računalnikom konec šestdesetih kot študent tehnične matematike (1967 - ).
 
-O začetkih računalništva pri nas in vlogi matematikov pri tem sem zbral nekaj podatkov v pregledu razvoja računalniškega izrazja ([PDF](https://www.drustvo-informatika.si/fileadmin/dsi2001/vabljeni_referati/batagelj.pdf), [WWW](http://vlado.fmf.uni-lj.si/pub/CONF/dsi.01/default.htm) in spominov ob 45. obletnici konference IFIP 1971 ([PDF, 2016](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=spomin:pub:ifip.pdf)).
+O začetkih računalništva pri nas in vlogi matematikov pri tem sem zbral nekaj podatkov v pregledu razvoja računalniškega izrazja ([PDF, 2001](https://www.drustvo-informatika.si/fileadmin/dsi2001/vabljeni_referati/batagelj.pdf), [WWW, 2001](http://vlado.fmf.uni-lj.si/pub/CONF/dsi.01/default.htm)) in spominov ob 45. obletnici konference IFIP 1971 ([PDF, 2016](http://vladowiki.fmf.uni-lj.si/lib/exe/fetch.php?media=spomin:pub:ifip.pdf)).
 
 * Vegove tablice
 * Križaničeva knjiga Elektronski računalniki
