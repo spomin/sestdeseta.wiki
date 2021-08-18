@@ -8,6 +8,6 @@ O začetkih računalništva pri nas in vlogi matematikov pri tem sem zbral nekaj
 * Križaničeva knjiga Elektronski računalniki
 * Več knjig v zbirki Sigma, ki prinašajo temeljne vsebine za računalniško matematiko
 * ZUSE
-* Več člankov v Obzorniku z računalniškimi vsebinami (COBISS)
+* Več člankov v Obzorniku z računalniškimi vsebinami ([COBISS](cobiss))
 * Računalniški predmeti na matematiki
 * Štabi-jeva stran
